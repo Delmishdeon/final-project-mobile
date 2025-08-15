@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "902209481047",
+    "project_id": "fir-mapassignment",
+    "storage_bucket": "fir-mapassignment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902209481047:android:3857bb082b36d9d8037612",
+        "android_client_info": {
+          "package_name": "com.example.firebase_map_assignment"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "902209481047-prgt5k7ed2s562epv28j7a29ccgi056b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.firebase_map_assignment",
+            "certificate_hash": "8cb455d0563fd4c7ec42ef6125a26da5a45b51ff"
+          }
+        },
+        {
+          "client_id": "902209481047-t0f1o071q0s1bqo4qmb0dbq1ue6km2oe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAni2jTGZcx7-Yn7pC4hl1gJYcenuYM_Js"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "902209481047-t0f1o071q0s1bqo4qmb0dbq1ue6km2oe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
